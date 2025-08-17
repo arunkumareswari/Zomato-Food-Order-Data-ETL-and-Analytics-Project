@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zomato-like App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fafc;
+    }
+
+    header {
+      background-color: #ff4d4d;
+      color: #fff;
+      padding: 25px 0;
+      text-align: center;
+      font-size: 24px;
+      font-weight: 600;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .container {
+      max-width: 450px;
+      margin: 40px auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+      color: #444;
+    }
+
+    input[type="number"],
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .button {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      background-color: #ff4d4d;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .button:hover {
+      background-color: #e03e3e;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    @media (max-width: 500px) {
+      .container {
+        margin: 20px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Welcome to the Zomato-like App
+  </header>
+
+  <main class="container">
+    <h2>Place Your Order</h2>
+    <form action="/place_order" method="POST">
+      <label for="biriyani_quantity">🍛 Biriyani</label>
+      <input type="number" id="biriyani_quantity" name="biriyani_quantity" value="0" min="0" />
+
+      <label for="paneer_quantity">🧀 Paneer</label>
+      <input type="number" id="paneer_quantity" name="paneer_quantity" value="0" min="0" />
+
+      <label for="butter_chicken_quantity">🍗 Butter Chicken</label>
+      <input type="number" id="butter_chicken_quantity" name="butter_chicken_quantity" value="0" min="0" />
+
+      <label for="address">🏠 Delivery Address</label>
+      <input type="text" id="address" name="address" placeholder="Enter your address" required />
+
+      <button type="submit" class="button">Place Order</button>
+    </form>
+  </main>
+
+  <footer>
+    &copy; 2025 Zomato-like App &middot; All Rights Reserved
+  </footer>
+
+</body>
+</html>
